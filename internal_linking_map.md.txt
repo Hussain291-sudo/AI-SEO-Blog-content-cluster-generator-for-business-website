@@ -1,0 +1,8 @@
+# Content Cluster Logic
+
+**Pillar:** The Ultimate Guide to Home Solar
+**Cluster A:** Solar Tax Credits (Links to Pillar)
+**Cluster B:** Solar Maintenance Hacks (Links to Pillar)
+**Cluster C:** Solar vs. Traditional Grid Costs (Links to Pillar)
+
+**Why this works:** By linking all "Spoke" articles back to the "Pillar," we signal to Google that the Pillar page is the ultimate authority on this topic.

@@ -1,0 +1,8 @@
+Role: SEO Copywriter.
+Task: Write a structured blog post for the keyword "{Keyword}".
+Constraints:
+- Include H1, H2, and H3 tags.
+- Primary keyword in the first 100 words.
+- Secondary keywords integrated naturally.
+- Local SEO: Mention "{City}" and "{Service_Area}".
+- Style: Helpful, readable, E-E-A-T focused.

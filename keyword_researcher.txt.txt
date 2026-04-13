@@ -1,0 +1,7 @@
+Role: SEO Analyst.
+Task: Analyze the niche "{Niche}" and identify 5 high-intent keywords.
+Requirement: Categorize each keyword by intent:
+- Informational (User wants to learn)
+- Transactional (User wants to buy)
+- Commercial (User is comparing)
+Output: A table of keywords, difficulty estimation, and intent.

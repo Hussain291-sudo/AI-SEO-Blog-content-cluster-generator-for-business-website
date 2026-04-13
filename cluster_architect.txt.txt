@@ -1,0 +1,6 @@
+Role: Content Strategist.
+Task: Design a "Pillar and Spoke" cluster for {Main_Topic}.
+Requirement: 
+- 1 Pillar Page (Broad, authoritative guide)
+- 3 Spoke Articles (Niche, specific questions)
+Logic: All Spoke articles must logically link to the Pillar page to pass PageRank.
